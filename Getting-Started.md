@@ -2,7 +2,7 @@ Create a new material and select a Wireframe Artist shader.
 
 ![create](http://i.imgur.com/dgcnNCT.png)
 
-When DirectX 11 is not your target graphics API, wireframe data needs to be baked into the mesh (barycentric coordinates). If this mesh data is not available, this package provides a [wireframe baker editor extension](#Wireframe-Baker).
+When DirectX 11 is not your target graphics API, wireframe data needs to be baked into the mesh (barycentric coordinates). If this mesh data is not available, this package provides a [wireframe baker editor extension](#wireframe-baker).
 
 ## DirectX 11
 When DirectX 11 is your target Graphics API, you can just apply a wireframe shader to any Mesh Renderer. There is no need to bake wireframe data into the mesh, except for the Angle Threshold mode (see Wireframe Baker Window).
