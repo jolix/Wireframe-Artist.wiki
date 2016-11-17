@@ -39,4 +39,34 @@ Wireframe Artist allows you to add a glow or a barycentric gradient radiating fr
 
 ![Imgur](http://i.imgur.com/sA1yASHl.png)
 
+Property | Description
+:---|:---
+Enable | Enable or disable glow. (Disable for best performance)
+Color | The color of the glow.
+Emission | Light emitting with the color above.
+Distance | The distance on the surface affected by the glow.
+Power | The strength of the glow.
+
+- Fade -
+These settings control the fading in/out of the wireframe when the camera gets close/far.
+
+![Imgur](http://i.imgur.com/6c7wYwVl.png)
+
+Property | Description
+:---|:---
+Enable | Enable or disable fading. (Disable for best performance)
+Fade To | **Surface:** Fade to the surface when the camera is far away. <br> **Wire:** Fade to the wire material when the camera is far away.
+Distance | Fading distance from the camera.
+Transition Speed | Fading transition speed.
+
+- Preferences -
+
+![Imgur](http://i.imgur.com/X4jhqdYl.png)
+
+Property | Description
+:---|:---
+Use Slider Limits | Enable or disable property sliders where appropriate. This enables/disables the range limits for some float values.
+Cull Mode | Backface culling mode.
+ZWrite | Controls whether pixels from this material are written to the depth buffer. This option resets when changing the render mode.
+
 
