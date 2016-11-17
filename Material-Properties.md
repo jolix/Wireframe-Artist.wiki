@@ -4,7 +4,7 @@
 
 ## - Wireframe -
 
-![Imgur](http://i.imgur.com/6jqLCIt.png)
+![Imgur](http://i.imgur.com/6jqLCIt.png)<a href="http://imgur.com/YstBlLb"><img src="http://i.imgur.com/YstBlLbh.png" width=550/></a>
 
 Property | Description
 :---|:---
@@ -24,8 +24,6 @@ Mask | Mask texture to hide or fade parts of the wireframe. White pixels are sho
 Distance Scale | This determines how the distance field is calculated. Be sure the baking mode matches (more info). <br> **Default:** Normalized by dividing by the minimum distance. This solves the artefacts caused by pure barycentrics. <br> **Screen Space:** All wires have equal width in screen space. (Not supported with a smooth Wire Style) <br> **World Space:** All wires have equal width in world space. <br> **Barycentric:** Pure barycentric distance field. Choose this option when using an Angle Threshold baking mode.
 Data Channel | Where is the wireframe data baked into? <br> **UV3:** The fourth UV channel of the mesh. <br> **Color:** The COLOR channel of the mesh.
 Anti-aliasing | This will anti-alias the transition between wire and surface (not the wire texture itself). Set to 0 for best performance.
-
-[![Imgur](http://i.imgur.com/YstBlLbl.png)](http://i.imgur.com/YstBlLbh.png)
 
 ## - Surface -
 
@@ -47,7 +45,7 @@ Emission | Light emitting with the color above.
 Distance | The distance on the surface affected by the glow.
 Power | The strength of the glow.
 
-- Fade -
+## - Fade -
 These settings control the fading in/out of the wireframe when the camera gets close/far.
 
 ![Imgur](http://i.imgur.com/6c7wYwVl.png)
@@ -59,7 +57,7 @@ Fade To | **Surface:** Fade to the surface when the camera is far away. <br> **W
 Distance | Fading distance from the camera.
 Transition Speed | Fading transition speed.
 
-- Preferences -
+## - Preferences -
 
 ![Imgur](http://i.imgur.com/X4jhqdYl.png)
 
