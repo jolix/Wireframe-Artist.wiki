@@ -4,6 +4,7 @@
 
 ## - Wireframe -
 
+![Imgur](http://i.imgur.com/6jqLCIt.png)
 
 Property | Description
 :---|:---
@@ -23,3 +24,19 @@ Mask | Mask texture to hide or fade parts of the wireframe. White pixels are sho
 Distance Scale | This determines how the distance field is calculated. Be sure the baking mode matches (more info). <br> **Default:** Normalized by dividing by the minimum distance. This solves the artefacts caused by pure barycentrics. <br> **Screen Space:** All wires have equal width in screen space. (Not supported with a smooth Wire Style) <br> **World Space:** All wires have equal width in world space. <br> **Barycentric:** Pure barycentric distance field. Choose this option when using an Angle Threshold baking mode.
 Data Channel | Where is the wireframe data baked into? <br> **UV3:** The fourth UV channel of the mesh. <br> **Color:** The COLOR channel of the mesh.
 Anti-aliasing | This will anti-alias the transition between wire and surface (not the wire texture itself). Set to 0 for best performance.
+
+[![Imgur](http://i.imgur.com/YstBlLbl.png)](http://i.imgur.com/YstBlLbh.png)
+
+## - Surface -
+
+![Imgur](http://i.imgur.com/sJNR6FIl.png)
+
+This panel is based on Unity’s Standard Shader material. For more information, go to this documentation page. Height Maps and Secondary Maps are not supported yet.
+
+## - Glow -
+
+Wireframe Artist allows you to add a glow or a barycentric gradient radiating from the edges. Note that the same effect can be achieved with greater control using a wireframe albedo texture with a height of 1 pixel and UV Set set to Barycentric.
+
+![Imgur](http://i.imgur.com/sA1yASHl.png)
+
+
