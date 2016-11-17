@@ -8,18 +8,18 @@
 Property | Description
 :---|:---
 Albedo | Wire texture and color.
-UV Set | UV0: The wire texture will be drawn following the usual first UV channel. <br> Barycentric: The wire texture will be drawn with barycentric coordinates.
+UV Set | **UV0:** The wire texture will be drawn following the usual first UV channel. <br> **Barycentric:** The wire texture will be drawn with barycentric coordinates.
 Opacity | Determines the opacity of the wireframe on top of the surface.
 Transparency | Determines the transparency, regardless of the surface properties.
 Emission | Light emission of the wireframe.
 Metallic | Wire metallic property for Physically Based Rendering.
 Smoothness | Wire smoothness property for Physically Based Rendering.
-Lighting Mode | Surface: The wireframe is painted on the surface <br> Overlay: The wireframe lies stiff on top of the surface <br> Unlit: The wireframe is not affected by lights or shadows. (Best performance)
+Lighting Mode | **Surface:** The wireframe is painted on the surface <br> **Overlay:** The wireframe lies stiff on top of the surface <br> **Unlit:** The wireframe is not affected by lights or shadows. (Best performance)
 Thickness | The width of the wire.
-Wire Style | Default: Straight rectangular wires. (Best performance) <br> Smooth: Smooth transitions at vertex points.
+Wire Style | **Default:** Straight rectangular wires. (Best performance) <br> **Smooth:** Smooth transitions at vertex points.
 Smoothing | Determines how much to smooth out wires at vertex points.
 Invert Wireframe | Wireframe gets surface properties and surface gets wireframe properties. (This will disable glow properties.)
 Mask | Mask texture to hide or fade parts of the wireframe. White pixels are shown, black pixels are hidden.
-Distance Scale | This determines how the distance field is calculated. Be sure the baking mode matches (more info). <br> Default: Normalized by dividing by the minimum distance. This solves the artefacts caused by pure barycentrics. <br> Screen Space: All wires have equal width in screen space. (Not supported with a smooth Wire Style) <br> World Space: All wires have equal width in world space. <br> Barycentric: Pure barycentric distance field. Choose this option when using an Angle Threshold baking mode.
-Data Channel | Where is the wireframe data baked into? <br> UV3: The fourth UV channel of the mesh. <br> Color: The COLOR channel of the mesh.
+Distance Scale | This determines how the distance field is calculated. Be sure the baking mode matches (more info). <br> **Default:** Normalized by dividing by the minimum distance. This solves the artefacts caused by pure barycentrics. <br> **Screen Space:** All wires have equal width in screen space. (Not supported with a smooth Wire Style) <br> **World Space:** All wires have equal width in world space. <br> **Barycentric:** Pure barycentric distance field. Choose this option when using an Angle Threshold baking mode.
+Data Channel | Where is the wireframe data baked into? <br> **UV3:** The fourth UV channel of the mesh. <br> **Color:** The COLOR channel of the mesh.
 Anti-aliasing | This will anti-alias the transition between wire and surface (not the wire texture itself). Set to 0 for best performance.
