@@ -4,7 +4,7 @@
 
 ## - Wireframe -
 
-![Imgur](http://i.imgur.com/6jqLCIt.png)<a href="http://imgur.com/YstBlLb"><img src="http://i.imgur.com/YstBlLbh.png" width=550/></a>
+<a href="http://i.imgur.com/6jqLCIt.png" target="_blank"><img src="http://i.imgur.com/6jqLCIt.png" width=300/></a><a href="http://i.imgur.com/YstBlLb.png" target="_blank"><img src="http://i.imgur.com/YstBlLbh.png" width=400/></a>
 
 Property | Description
 :---|:---
