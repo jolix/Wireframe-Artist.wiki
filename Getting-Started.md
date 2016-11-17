@@ -28,4 +28,5 @@ Be sure to match the Distance Scale and the Data Channel for the material. If th
 Add a projector to your scene. Create a projector material and apply it to the projector. Note that every object projected upon needs a baked wireframe (except for DirectX 11). The Mask property defines the projector cookie.
 
 ![Imgur](http://i.imgur.com/dGxJvNa.png)
+
 ![Imgur](http://i.imgur.com/436wZpS.png)
