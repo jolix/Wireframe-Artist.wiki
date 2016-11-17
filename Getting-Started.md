@@ -1,0 +1,20 @@
+Create a new material and select a Wireframe Artist shader.
+
+When DirectX 11 is not your target graphics API, wireframe data needs to be baked into the mesh (barycentric coordinates). If this mesh data is not available, this package provides a wireframe baker editor extension.
+
+## DirectX 11
+When DirectX 11 is your target Graphics API, you can just apply a wireframe shader to any Mesh Renderer. There is no need to bake wireframe data into the mesh, except for the Angle Threshold mode (see Wireframe Baker Window).
+
+## Wireframe Baker
+Open the Wireframe Baker Window by selecting Tools > Wireframe Artist Baker or by pressing Ctrl+W on Windows or cmd+W on OS X.
+
+Select the objects in the Project or the Hierarchy Window that need to be baked.
+
+Choose your preferred settings and press the Bake button. The output assets will be placed in the folder Baked Assets.
+
+
+Be sure to match the Distance Scale and the Data Channel for the material. If the baking mode is Angle Threshold, choose Barycentric as Distance Scale on the corresponding material.
+
+
+## Projector
+Add a projector to your scene. Create a projector material and apply it to the projector. Note that every object projected upon needs a baked wireframe (except for DirectX 11). The Mask property defines the projector cookie.
