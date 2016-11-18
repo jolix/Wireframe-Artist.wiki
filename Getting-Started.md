@@ -7,6 +7,10 @@ When DirectX 11 is not your target graphics API, wireframe data needs to be bake
 ## DirectX 11
 When DirectX 11 is your target Graphics API, you can just apply a wireframe shader to any Mesh Renderer. There is no need to bake wireframe data into the mesh, except for the Angle Threshold mode (see [Wireframe Baker Window](https://github.com/jolix/Wireframe-Artist/wiki/Wireframe-Baker-Window)).
 
+## Mobile
+The _Mobile_ shader will compile to either Shader Model 2.0 or 3.0 depending on your target.
+Note that the _Glow_ feature is disabled with Shader Model 2.0.
+
 ## Wireframe Baker
 Open the Wireframe Baker Window by selecting Tools > Wireframe Artist Baker or by pressing Ctrl+W on Windows or cmd+W on OS X.
 
