@@ -15,7 +15,7 @@ Note: To enable the **Angle Threshold** feature, use a Non-DX11 shader and bake 
 
 
 ## Mobile
-This shader is a limited diffuse shader using the built-in Lambert lighting model. The _Fade_ feature is not supported.
+This shader is a limited diffuse shader using the built-in Lambert lighting model. The _Fade_ and _Anti-aliasing_ features are not supported to increase performance.
 The _Mobile_ shader will compile to either [shader model 2.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html) or 3.0 depending on your target.
 Note that the _Glow_ feature is disabled with shader model 2.0.
 
