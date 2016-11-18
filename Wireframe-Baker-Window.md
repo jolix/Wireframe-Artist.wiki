@@ -9,3 +9,20 @@ Scene Scale | How much are the models scaled in the scene?
 Import Scale | How much are the models scaled compared to what is in the source files?
 Threshold Angle | (Degrees) Displays the wireframe only for edges sharper than the threshold angle.
 Apply Material | Clone all source materials and replace with wireframe materials.
+
+# Guide
+Open the Wireframe Baker Window by selecting Tools > Wireframe Artist Baker or by pressing Ctrl+W on Windows or cmd+W on OS X.
+
+![Imgur](http://i.imgur.com/ZC6QyNG.png)
+
+Select the objects in the Project or the Hierarchy Window that need to be baked.
+
+![Imgur](http://i.imgur.com/KTAg2vz.png)
+
+Choose your preferred settings and press the Bake button. The output assets will be placed in the folder Baked Assets.
+
+![Imgur](http://i.imgur.com/exLYY3S.png)
+
+Be sure to match the Distance Scale and the Data Channel for the material. If the baking mode is Angle Threshold, choose Barycentric as Distance Scale on the corresponding material.
+
+![Imgur](http://i.imgur.com/48eaPOJ.png)
