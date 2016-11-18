@@ -11,7 +11,7 @@ This shader will ignore wireframe data baked into the mesh.
 * Not supported on DX9, DX11 9.x (WinPhone), OpenGL ES 2.0/3.0/3.1, Metal. <br>
 * Supported on DX11+, OpenGL 3.2+, OpenGL ES 3.1+AEP, PS4/XB1 consoles. <br>
 
-Note: To enable the *Angle Threshold* feature, use a Non-DX11 shader and bake the wireframe (see [Wireframe Baker Window](https://github.com/jolix/Wireframe-Artist/wiki/Wireframe-Baker-Window)).
+Note: To enable the **Angle Threshold** feature, use a Non-DX11 shader and bake the wireframe (see [Wireframe Baker Window](https://github.com/jolix/Wireframe-Artist/wiki/Wireframe-Baker-Window)).
 
 
 ## Mobile
