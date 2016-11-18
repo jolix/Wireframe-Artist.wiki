@@ -5,7 +5,9 @@ Create a new material and select a Wireframe Artist shader.
 When DirectX 11 is not your target graphics API, wireframe data needs to be baked into the mesh (barycentric coordinates). If this mesh data is not available, this package provides a [wireframe baker editor extension](#wireframe-baker).
 
 ## DirectX 11
-When DirectX 11 is your target Graphics API, you can just apply a wireframe shader to any Mesh Renderer. There is no need to bake wireframe data into the mesh, except for the Angle Threshold mode (see [Wireframe Baker Window](https://github.com/jolix/Wireframe-Artist/wiki/Wireframe-Baker-Window)).
+When DirectX 11 is your target Graphics API, you can just apply a wireframe shader to any Mesh Renderer. 
+This shader will ignore wireframe data baked into the mesh. 
+To enable the _Angle Threshold_ feature, use a Non-DX11 shader and bake the wireframe (see [Wireframe Baker Window](https://github.com/jolix/Wireframe-Artist/wiki/Wireframe-Baker-Window)).
 
 This shader uses [shader model 4.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html): <br>
 Not supported on DX9, DX11 9.x (WinPhone), OpenGL ES 2.0/3.0/3.1, Metal. <br>
