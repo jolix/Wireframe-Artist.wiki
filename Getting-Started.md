@@ -22,6 +22,10 @@ Note that the _Glow_ feature is disabled with shader model 2.0.
 ## Unlit
 The Unlit shader, as the name suggests, is not affected by lights at all. PBR properties like smoothness, emission and metallic are disabled.
 
+## VR
+All Wireframe Artist shaders support VR, because they are based on Unity's built-in shaders. 
+When performance is important, it is recommended to disable the _Glow_, _Fade_ and _Anti-aliasing_ features (disable AA by setting it to 0). The _Mobile_ and the _Unlit_ wireframe shaders have the best performance.
+
 ## Projector
 Add a [projector](https://docs.unity3d.com/Manual/class-Projector.html) to your scene. Create a projector material and apply it to the projector. Note that every object projected upon needs a baked wireframe (except for DirectX 11). The Mask property defines the projector cookie.
 
