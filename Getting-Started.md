@@ -51,7 +51,6 @@ Be sure to match the Distance Scale and the Data Channel for the material. If th
 
 ![Imgur](http://i.imgur.com/48eaPOJ.png)
 
-<!---
 ## Baking at Run-time
 
 It is also possible to bake meshes at run-time. This is especially useful for procedural generation. 
@@ -74,4 +73,3 @@ Example:
     using WireframeArtist
     ...
     mesh = WireframeBaker.Convert(mesh, BakingMode.AngleThreshold, Channel.UV3, thresholdAngle:20);
--->
