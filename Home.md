@@ -1,6 +1,6 @@
 Welcome to the Wireframe Artist wiki!
 
-Baking Tutorial (baking not required for DX11, except _Angle Threshold_ mode): https://www.youtube.com/watch?v=47zsxo5c33w
+[Baking Tutorial Video]( https://www.youtube.com/watch?v=47zsxo5c33w) (baking not required for DX11, except _Angle Threshold_ mode):
 
 * [Getting Started](https://github.com/jolix/Wireframe-Artist/wiki/Getting-Started)
 * [Material Properties](https://github.com/jolix/Wireframe-Artist/wiki/Material-Properties)
