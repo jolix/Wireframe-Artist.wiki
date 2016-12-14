@@ -34,6 +34,9 @@ Add a [projector](https://docs.unity3d.com/Manual/class-Projector.html) to your 
 ![Imgur](http://i.imgur.com/436wZpS.png)
 
 # Wireframe Baker
+
+[**Baking Tutorial Video**]( https://www.youtube.com/watch?v=47zsxo5c33w) (baking not required for DX11, except _Angle Threshold_ mode)
+
 Open the Wireframe Baker Window by selecting Tools > Wireframe Artist Baker or by pressing Ctrl+W on Windows or cmd+W on OS X.
 
 ![Imgur](http://i.imgur.com/ZC6QyNG.png)
