@@ -1,3 +1,5 @@
+[**Baking Tutorial Video**]( https://www.youtube.com/watch?v=47zsxo5c33w) (baking not required for DX11, except _Angle Threshold_ mode)
+
 ![Imgur](http://i.imgur.com/HbdEjQPl.png) ![Imgur](http://i.imgur.com/fANW3c4l.png)
 
 
