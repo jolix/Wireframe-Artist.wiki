@@ -1,8 +1,8 @@
-Create a new material and select a Wireframe Artist shader.
+1. Create a new material and select a Wireframe Artist shader. 
+     
+      ![create](http://i.imgur.com/dgcnNCT.png)
 
-![create](http://i.imgur.com/dgcnNCT.png)
-
-When shader model 4.0 (including DirectX 11) is not your target graphics API, wireframe data needs to be baked into the mesh (barycentric coordinates). If this mesh data is not available, this package provides a [wireframe baker editor extension](#wireframe-baker).
+2. When shader model 4.0 (including DirectX 11) is not your target graphics API, wireframe data needs to be baked into the mesh (barycentric coordinates). If this mesh data is not available, this package provides a [wireframe baker editor extension](#wireframe-baker).
 
 ## DirectX 11 (Shader Model 4.0)
 When shader model 4.0 is your target Graphics API, you can just apply a wireframe shader to any Mesh Renderer. 
