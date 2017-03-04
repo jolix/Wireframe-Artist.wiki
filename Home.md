@@ -1,3 +1,9 @@
+_**Errors on import** on the newest version of Unity: please contact jolixmail@gmail.com. An update has been submitted to the Asset Store, but it takes a few days to get approved._
+
+
+***
+
+
 Welcome to the wiki and thank you for purchasing Wireframe Artist!
 
 **Please consider rating the package in your [asset downloads](https://www.assetstore.unity3d.com/en/#!/account/downloads/search=wireframe%20artist) or leave a review on the [asset page](https://www.assetstore.unity3d.com/en/#!/content/76059). This will help the growth of this asset.**
