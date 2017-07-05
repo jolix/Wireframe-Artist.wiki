@@ -5,8 +5,6 @@ Welcome to the wiki and thank you for purchasing Wireframe Artist!
 
 For feedback and support: contact [@lejolix](https://twitter.com/messages/compose?recipient_id=396533266) or [jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
 <br>
-For feature requests: [Google Form](https://goo.gl/forms/ltCtSf193MUrzLuv2)
-<br>
 Latest online documentation: https://github.com/jolix/Wireframe-Artist/wiki
 
 * [Getting Started](https://github.com/jolix/Wireframe-Artist/wiki/Getting-Started)
